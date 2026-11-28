@@ -323,6 +323,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
+- [ViralForge](https://github.com/fendouai/ViralForge) - Local short-video structural analysis and editable VFML project export over stdio MCP.
 ## 🎮 <a name="gaming"></a>Gaming
 
 > Gaming data and Game Development tools.
